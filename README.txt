@@ -13,7 +13,8 @@ FOLDER LAYOUT (keep these folders exactly as they are)
     main.js                  <- menu, prices, style finder, gallery, booking
   images/
     hero/
-      hero-salon-chair.jpg   <- top-of-page photo
+      hero-locs-wide.mp4/.jpg <- top-of-page video + still (computers)
+      hero-locs-tall.mp4/.jpg <- top-of-page video + still (phones)
     gallery/
       work-*.jpg             <- salon photos shown in "Recent work"
 
@@ -57,4 +58,4 @@ OTHER HOSTS
 - Netlify Drop: drag this whole folder onto app.netlify.com/drop.
 - cPanel-style hosting: upload the contents into public_html/.
 
-Keep the Unsplash photo credit in the footer while using the stock hero photo.
+Keep the Pexels video credit in the footer while using the stock hero video.
