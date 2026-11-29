@@ -221,6 +221,21 @@ document.getElementById("copyBtn").addEventListener("click",function(){
   catch(err){n.textContent="Couldn't copy automatically. Select the text above to copy it.";}
 });
 
+/* hero video: wide or tall cut to match the screen. Skipped for reduced motion and data saver, which keep the still photo. */
+(function(){
+  var box=document.getElementById("heroMedia");if(!box)return;
+  var c=navigator.connection;
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches||(c&&c.saveData))return;
+  var cut=matchMedia("(orientation: portrait)").matches?"tall":"wide";
+  var v=document.createElement("video");
+  v.muted=true;v.loop=true;v.autoplay=true;v.playsInline=true;
+  v.setAttribute("muted","");v.setAttribute("playsinline","");v.setAttribute("aria-hidden","true");
+  v.poster="images/hero/hero-locs-"+cut+".jpg";v.src="images/hero/hero-locs-"+cut+".mp4";
+  v.addEventListener("playing",function(){v.classList.add("on");});
+  box.appendChild(v);
+  var p=v.play();if(p&&p.catch)p.catch(function(){});
+})();
+
 /* header, mobile menu, mobile book bar */
 var hdr=document.getElementById("hdr"),mbar=document.getElementById("mbar"),bookSec=document.getElementById("book");
 function onScroll(){
