@@ -201,9 +201,20 @@ header:not(.solid) nav.main .btn{background:var(--gold);color:#1a0f17}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:64px}
 .two>*{min-width:0}
 .about p{color:var(--muted);max-width:52ch}
-.bio{margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
-.bio h3{font-family:var(--display);font-size:1.6rem;font-weight:600;margin:0 0 12px;color:var(--fg)}
+.bio{position:relative;margin-top:34px;padding:30px 28px 26px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.bio::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--brass),var(--gold),var(--brass))}
+.bio-head{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+.bio-mono{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--plum);color:var(--gold);font:italic 600 1.55rem/1 var(--display);letter-spacing:.02em;box-shadow:0 0 0 3px var(--card),0 0 0 4.5px var(--brass)}
+.bio h3{font-family:var(--display);font-size:clamp(1.4rem,5.6vw,1.75rem);font-weight:600;margin:0;color:var(--fg)}
+.bio-role{color:var(--brass-text)!important;margin:6px 0 0;font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-text)}
+.bio p{position:relative}
+.bio-lead{font-size:1.06rem;color:var(--fg)!important}
+.bio-lead::first-letter{float:left;font:600 3.6rem/.8 var(--display);color:var(--brass);margin:.32rem .5rem 0 0}
+.bio strong{font-family:var(--display);font-style:italic;font-weight:600;font-size:1.25em;color:var(--fg)}
+.bio-sign{margin:18px 0 0;font:italic 600 2rem/1 var(--display);color:var(--brass)!important}
+.bio-sign::before{content:"";display:inline-block;width:28px;height:1.5px;background:currentColor;vertical-align:middle;margin-right:12px;opacity:.7}
 .bio .note{margin-top:14px}
+@media (max-width:480px){.bio{padding:26px 20px 22px}.bio-head{gap:14px}.bio-mono{width:54px;height:54px;font-size:1.3rem}}
 .pull{font-family:var(--display);font-style:italic;font-size:1.7rem;line-height:1.25;color:var(--fg)!important;border-left:3px solid var(--brass);padding-left:20px;margin:28px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:var(--shadow)}
 .map{margin-top:22px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:var(--surface)}
