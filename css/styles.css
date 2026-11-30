@@ -208,9 +208,6 @@ header:not(.solid) nav.main .btn{background:var(--gold);color:#1a0f17}
 .bio h3{font-family:var(--display);font-size:clamp(1.4rem,5.6vw,1.75rem);font-weight:600;margin:0;color:var(--fg)}
 .bio-role{color:var(--brass-text)!important;margin:6px 0 0;font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-text)}
 .bio p{position:relative}
-.bio-lead{font-size:1.06rem;color:var(--fg)!important}
-.bio-lead::first-letter{float:left;font:600 3.6rem/.8 var(--display);color:var(--brass);margin:.32rem .5rem 0 0}
-.bio strong{font-family:var(--display);font-style:italic;font-weight:600;font-size:1.25em;color:var(--fg)}
 .bio-sign{margin:18px 0 0;font:italic 600 2rem/1 var(--display);color:var(--brass)!important}
 .bio-sign::before{content:"";display:inline-block;width:28px;height:1.5px;background:currentColor;vertical-align:middle;margin-right:12px;opacity:.7}
 .bio .note{margin-top:14px}
